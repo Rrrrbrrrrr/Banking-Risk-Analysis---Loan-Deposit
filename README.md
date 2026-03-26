@@ -18,11 +18,11 @@ Provides a high-level overview of customer demographics and overall financial he
 
 ### 2. Loan Analysis
 Detailed breakdown of credit risk, loan distribution, and repayment capabilities.
-![Loan Analysis](Loan_Analysis.png)
+![Home Dashboard](Dashboard_Screenshots/Loan_Analysis.png)
 
 ### 3. Deposit Analysis
 Insights into saving patterns and product holding behavior across different segments.
-![Deposit Analysis](Deposit_Analysis.png)
+![Home Dashboard](Dashboard_Screenshots/Deposit_Analysis.png)
 
 ## 🛠️ Tech Stack
 * **Language:** Python (Pandas, NumPy)
