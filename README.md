@@ -14,7 +14,7 @@ Below are the key visual insights derived from the analysis:
 
 ### 1. Home Dashboard
 Provides a high-level overview of customer demographics and overall financial health.
-![Home Dashboard](Home_Dashboard.png)
+![Home Dashboard](Dashboard_Screenshots/Home_Dashboard.png)
 
 ### 2. Loan Analysis
 Detailed breakdown of credit risk, loan distribution, and repayment capabilities.
